@@ -116,7 +116,7 @@ A collaborative software engineering project focused on building a civic engagem
 
 `Node.js` `Express.js` `MongoDB` `Git`
 
-[View Repository](https://github.com/RefilweSegele/CivicConnect_SEN381)
+[View Repository](https://github.com/RefilweSegele/CivicConnect_SEN381.git)
 
 
 ## Engineering Interests
