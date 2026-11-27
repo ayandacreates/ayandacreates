@@ -101,7 +101,7 @@ An academic engineering project exploring real-time fatigue detection for single
 
 `Python` `OpenCV` `TensorFlow` `Computer Vision`
 
-[View Repository](YOUR_FATIGUE_PROJECT_URL)
+[View Repository](https://github.com/FreerkvdB/AI-Enabled-Pilot-Fatigue-Detection-Safety-System.git)
 
 
 ### 03. CivicConnect
