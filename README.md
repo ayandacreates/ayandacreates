@@ -84,7 +84,7 @@ A project focused on designing and developing a structured task management appli
 
 `Java` `Spring Boot` `REST API`
 
-[View Repository](https://github.com/YOUR_GITHUB_USERNAME/task-management-api)
+[View Repository](https://github.com/ayandacreates/task-management-api.git)
 
 **Status:** In development
 
@@ -127,14 +127,6 @@ A collaborative software engineering project focused on building a civic engagem
 - Artificial intelligence and machine learning
 - Computer vision and intelligent systems
 - Software quality, maintainability and version control
-  
-
-## GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=1A1025&title_color=C4A1FF&icon_color=A78BFA&text_color=E9DDF7&include_all_commits=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=1A1025&title_color=C4A1FF&text_color=E9DDF7" alt="Most used programming languages" />
-</p>
 
 
 ## Beyond the Code
