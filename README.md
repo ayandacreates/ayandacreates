@@ -16,7 +16,6 @@
   </a>
 </p>
 
----
 
 ## About
 
@@ -32,7 +31,6 @@ My interests span application development, database design, computer vision and 
 - 🤖 Building experience in AI, machine learning and computer vision
 - 🔍 Driven by continuous learning, experimentation and practical problem-solving
 
----
 
 ## Technical Stack
 
@@ -72,7 +70,6 @@ My interests span application development, database design, computer vision and 
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-7E22CE?style=flat-square&logo=intellijidea&logoColor=white" />
 </p>
 
----
 
 ## Selected Projects
 
@@ -91,7 +88,6 @@ A project focused on designing and developing a structured task management appli
 
 **Status:** In development
 
----
 
 ### 02. AI-Enabled Pilot Fatigue Detection System
 **Artificial Intelligence | Computer Vision**
@@ -107,7 +103,6 @@ An academic engineering project exploring real-time fatigue detection for single
 
 [View Repository](YOUR_FATIGUE_PROJECT_URL)
 
----
 
 ### 03. CivicConnect
 **Collaborative Software Engineering Project**
@@ -123,7 +118,6 @@ A collaborative software engineering project focused on building a civic engagem
 
 [View Repository](https://github.com/RefilweSegele/CivicConnect_SEN381)
 
----
 
 ## Engineering Interests
 
@@ -133,8 +127,7 @@ A collaborative software engineering project focused on building a civic engagem
 - Artificial intelligence and machine learning
 - Computer vision and intelligent systems
 - Software quality, maintainability and version control
-
----
+  
 
 ## GitHub Activity
 
@@ -143,11 +136,6 @@ A collaborative software engineering project focused on building a civic engagem
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=1A1025&title_color=C4A1FF&text_color=E9DDF7" alt="Most used programming languages" />
 </p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=1A1025&ring=C4A1FF&fire=A78BFA&currStreakLabel=C4A1FF&sideLabels=E9DDF7&dates=AA9BBE&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-</p>
-
----
 
 ## Beyond the Code
 
@@ -155,7 +143,6 @@ I believe engineering is as much about people and problem-solving as it is about
 
 Outside my technical work, I've been involved in student leadership, club development, collaborative initiatives and technology-focused events. These experiences have helped me develop communication, organisation, teamwork and the ability to work with different people towards shared goals.
 
----
 
 <p align="center">
   <b>Always learning. Always building. Always evolving.</b>
