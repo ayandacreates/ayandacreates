@@ -11,7 +11,7 @@
   <a href="mailto:ayandacademic@gmail.com">
     <img src="https://img.shields.io/badge/Email-Connect-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/ayanda-mabena-8685802a8/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
