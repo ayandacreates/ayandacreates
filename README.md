@@ -1,7 +1,7 @@
 
 <h1 align="center">AYANDA MABENA</h1>
 
-<h3 align="center">Software Engineer in Development | Backend Engineering | Applied AI</h3>
+<h3 align="center">Software Engineering Student | Java, Python & Applied AI</h3>
 
 <p align="center">
   <i>Curious by nature. Analytical by design. Building with purpose.</i>
@@ -85,8 +85,6 @@ A project focused on designing and developing a structured task management appli
 `Java` `Spring Boot` `REST API`
 
 [View Repository](https://github.com/ayandacreates/task-management-api.git)
-
-**Status:** In development
 
 
 ### 02. AI-Enabled Pilot Fatigue Detection System
