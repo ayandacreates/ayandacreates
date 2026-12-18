@@ -8,15 +8,7 @@
 
 <br/>
 
-[![Theme](https://img.shields.io/badge/Theme-Purple%20Plum-5B2356?style=for-the-badge)](#about)
-[![Focus](https://img.shields.io/badge/Focus-Backend%20%26%20Applied%20AI-7E3AF2?style=for-the-badge)](#selected-projects)
-<!-- AUTO-UPDATE:BADGE:START -->
-![Last Commit Sync](https://img.shields.io/badge/Synced-Manual%20Setup-4A1D47?style=for-the-badge)
-<!-- AUTO-UPDATE:BADGE:END -->
-
 </div>
-
----
 
 ## About
 
@@ -67,7 +59,7 @@ A task management application built to help a team assign, organise, and monitor
 - Integrated database functionality and designed workflows for task allocation and team accountability.
 
 **Technologies:** `Java` `Spring Boot` `SQL`  
-[View Repository →](https://github.com/YOUR-USERNAME/task-management-app)
+[View Repository →](https://github.com/ayandacreates/task-management-api.git)
 
 ### 02. AI-Enabled Pilot Fatigue Detection System
 *Machine Learning | Computer Vision*
@@ -106,6 +98,3 @@ Outside software development, I participate in student leadership, technology in
 
 > *Always learning. Always building. Always evolving.*
 
-<!-- AUTO-UPDATE:META:START -->
-<sub>Last synced on commit: pending first workflow run</sub>
-<!-- AUTO-UPDATE:META:END -->
