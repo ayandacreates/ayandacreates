@@ -45,7 +45,6 @@ I'm a Software Engineering student pursuing a Bachelor of Computing, interested 
 ![Git](https://img.shields.io/badge/Git-6D2B68?style=flat-square&logo=git&logoColor=F3E8FF)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-7E3578?style=flat-square&logo=githubactions&logoColor=F3E8FF)
 
----
 
 ## Selected Projects
 
@@ -84,9 +83,8 @@ A civic engagement platform developed using a layered monolithic architecture.
 - Managed GitHub workflows, monitored CI/CD, and helped investigate merge conflicts and integration issues.
 
 **Technologies:** `Node.js` `Express.js` `MongoDB` `Git` `CI/CD`  
-[View Repository →](https://github.com/YOUR-USERNAME/civic-connect)
+[View Repository →](https://github.com/RefilweSegele/CivicConnect_SEN381.git)
 
----
 
 ## Engineering Interests
 
