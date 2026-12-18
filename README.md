@@ -1,129 +1,111 @@
-# AYANDA MABENA
+<div align="center">
 
-\<h3 align="center">Software Engineering Student | Java, Python & Applied AI\</h3>
+# Ayanda Mabena
 
-\<p align="center">
-&#x20; \<i>Curious by nature. Analytical by design. Building with purpose.\</i>
-\</p>
+**Software Engineering Student | Java, Python & Applied AI**
 
-\<p align="center">
-&#x20; \<a href="mailto\:ayandacademic\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Connect-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Connect-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/ayanda-mabena-8685802a8/](https://www.linkedin.com/in/ayanda-mabena-8685802a8/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+*Curious by nature. Analytical by design. Building with purpose.*
+
+<br/>
+
+[![Theme](https://img.shields.io/badge/Theme-Purple%20Plum-5B2356?style=for-the-badge)](#about)
+[![Focus](https://img.shields.io/badge/Focus-Backend%20%26%20Applied%20AI-7E3AF2?style=for-the-badge)](#selected-projects)
+<!-- AUTO-UPDATE:BADGE:START -->
+![Last Commit Sync](https://img.shields.io/badge/Synced-Manual%20Setup-4A1D47?style=for-the-badge)
+<!-- AUTO-UPDATE:BADGE:END -->
+
+</div>
+
+---
 
 ## About
 
-I'm a Software Engineering student pursuing a Bachelor of Computing, with a growing focus on backend development, software architecture and intelligent systems.
+I'm a Software Engineering student pursuing a Bachelor of Computing, interested in backend development, software architecture, and applied AI. I enjoy turning ideas into practical solutions, exploring how systems work, and solving problems through technology.
 
-I enjoy exploring how technology works beneath the surface, translating ideas into functional solutions and approaching problems with both technical curiosity and an engineering mindset.
+- 🎓 **Bachelor of Computing** – Software Engineering
+- 💻 **Backend and full-stack development**
+- 🧠 **Software architecture and system design**
+- 🤖 **Machine learning and computer vision**
 
-My interests span application development, database design, computer vision and the practical application of AI.
-
-- 🎓 Bachelor of Computing – Software Engineering
-- 💻 Interested in backend engineering and application development
-- 🧠 Exploring software architecture and system design
-- 🤖 Building experience in AI, machine learning and computer vision
-- 🔍 Driven by continuous learning, experimentation and practical problem-solving
+---
 
 ## Technical Stack
 
-**Programming Languages**
+### Languages
+![Java](https://img.shields.io/badge/Java-4A1D47?style=flat-square&logo=openjdk&logoColor=F3E8FF)
+![Python](https://img.shields.io/badge/Python-5B2356?style=flat-square&logo=python&logoColor=F3E8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-6D2B68?style=flat-square&logo=javascript&logoColor=F3E8FF)
+![SQL](https://img.shields.io/badge/SQL-7E3578?style=flat-square&logo=postgresql&logoColor=F3E8FF)
 
-\<p>   \<img src="[https://img.shields.io/badge/Java-7B3F00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-7B3F00?style=flat-square\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-6D28D9?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square\&logo=javascript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C%23-7E22CE?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-7E22CE?style=flat-square\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-6B4E9B?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-6B4E9B?style=flat-square\&logo=postgresql\&logoColor=white)" /> \</p>
+### Backend & Frameworks
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-5B2356?style=flat-square&logo=springboot&logoColor=F3E8FF)
+![Node.js](https://img.shields.io/badge/Node.js-4A1D47?style=flat-square&logo=nodedotjs&logoColor=F3E8FF)
+![Express.js](https://img.shields.io/badge/Express.js-6D2B68?style=flat-square&logo=express&logoColor=F3E8FF)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-7E3578?style=flat-square)
 
-**Backend & Frameworks**
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4A1D47?style=flat-square&logo=postgresql&logoColor=F3E8FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-5B2356?style=flat-square&logo=mongodb&logoColor=F3E8FF)
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-7E22CE?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-7E22CE?style=flat-square\&logo=springboot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-8B5CF6?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-8B5CF6?style=flat-square\&logo=express\&logoColor=white)" />
-\</p>
+### AI, Development & Tools
+![OpenCV](https://img.shields.io/badge/OpenCV-5B2356?style=flat-square&logo=opencv&logoColor=F3E8FF)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-4A1D47?style=flat-square&logo=tensorflow&logoColor=F3E8FF)
+![Git](https://img.shields.io/badge/Git-6D2B68?style=flat-square&logo=git&logoColor=F3E8FF)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-7E3578?style=flat-square&logo=githubactions&logoColor=F3E8FF)
 
-**Databases**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-6D28D9?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-6D28D9?style=flat-square\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-7E22CE?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-7E22CE?style=flat-square\&logo=mongodb\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-8B5CF6?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8B5CF6?style=flat-square\&logo=mysql\&logoColor=white)" />
-\</p>
-
-**AI, Development & Tools**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/OpenCV-6D28D9?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-6D28D9?style=flat-square\&logo=opencv\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-7E22CE?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-7E22CE?style=flat-square\&logo=tensorflow\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-8B5CF6?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-8B5CF6?style=flat-square\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-6B4E9B?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-6B4E9B?style=flat-square\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/IntelliJ_IDEA-7E22CE?style=flat-square&logo=intellijidea&logoColor=white](https://img.shields.io/badge/IntelliJ_IDEA-7E22CE?style=flat-square\&logo=intellijidea\&logoColor=white)" />
-\</p>
+---
 
 ## Selected Projects
 
-### 01. Task Management API
+### 01. Task Management Application
+*Full-Stack Development | Personal Project*
 
-**Backend Development | Personal Project**
+A task management application built to help a team assign, organise, and monitor work through a centralised dashboard.
 
-A project focused on designing and developing a structured task management application, with an emphasis on backend logic, entity relationships and organised application architecture.
+- Developed frontend and backend functionality using Java and Spring Boot.
+- Implemented task assignment and **Pending**, **Approved**, and **Declined** statuses.
+- Integrated database functionality and designed workflows for task allocation and team accountability.
 
-- Designing project and task relationships
-- Implementing task assignment and status management
-- Exploring REST API development and backend architecture
-
-`Java` `Spring Boot` `REST API`
-
-[View Repository](https://github.com/ayandacreates/task-management-api.git)
+**Technologies:** `Java` `Spring Boot` `SQL`  
+[View Repository →](https://github.com/YOUR-USERNAME/task-management-app)
 
 ### 02. AI-Enabled Pilot Fatigue Detection System
+*Machine Learning | Computer Vision*
 
-**Artificial Intelligence | Computer Vision**
+An academic project exploring real-time pilot fatigue detection through facial and mouth analysis.
 
-An academic engineering project exploring real-time fatigue detection for single-pilot aircraft through computer vision and sensor integration.
+- Supported AI/ML development and trained a model to identify fatigue indicators, including prolonged blinking and yawning.
+- Developed mouth and fatigue detection functionality.
+- Addressed false yawning detections caused by individual differences in mouth measurements by adjusting detection thresholds.
+- Connected fatigue alerts to a smartwatch using red flashing lights and vibration.
 
-- Facial landmark analysis and eye aspect ratio monitoring
-- Blink and yawn detection
-- Exploration of TensorFlow/Keras-based detection models
-- Multi-stage alert and fatigue monitoring concepts
-
-`Python` `OpenCV` `TensorFlow` `Computer Vision`
-
-[View Repository](https://github.com/FreerkvdB/AI-Enabled-Pilot-Fatigue-Detection-Safety-System.git)
+**Technologies:** `Python` `OpenCV` `TensorFlow` `Computer Vision`  
+[View Repository →](https://github.com/YOUR-USERNAME/pilot-fatigue-detection)
 
 ### 03. CivicConnect
+*Collaborative Software Engineering | Architecture & Technology Governance*
 
-**Collaborative Software Engineering Project**
+A civic engagement platform developed using a layered monolithic architecture.
 
-A collaborative software engineering project focused on building a civic engagement platform using a layered monolithic architecture.
+- Evaluated and documented the technology stack and translated stakeholder requirements for developers.
+- Maintained project documentation covering requirements, risks, and timelines.
+- Managed GitHub workflows, monitored CI/CD, and helped investigate merge conflicts and integration issues.
 
-- Contributed to architecture and technology stack decisions
-- Worked with Node.js and Express.js
-- Used MongoDB as the database technology
-- Explored Git workflows, branch management and pull request governance
+**Technologies:** `Node.js` `Express.js` `MongoDB` `Git` `CI/CD`  
+[View Repository →](https://github.com/YOUR-USERNAME/civic-connect)
 
-`Node.js` `Express.js` `MongoDB` `Git`
+---
 
 ## Engineering Interests
 
-- Backend application development
-- RESTful APIs and database management
-- Software architecture and design patterns
-- Artificial intelligence and machine learning
-- Computer vision and intelligent systems
-- Software quality, maintainability and version control
+`Backend Development` · `Full-Stack Applications` · `REST APIs` · `Database Design` · `Software Architecture` · `Artificial Intelligence` · `Computer Vision`
 
 ## Beyond the Code
 
-I believe engineering is as much about people and problem-solving as it is about technology.
+Outside software development, I participate in student leadership, technology initiatives, and collaborative projects. These experiences have strengthened my communication, teamwork, and problem-solving skills.
 
-Outside my technical work, I've been involved in student leadership, club development, collaborative initiatives and technology-focused events. These experiences have helped me develop communication, organisation, teamwork and the ability to work with different people towards shared goals.
+> *Always learning. Always building. Always evolving.*
 
-\<p align="center">
-&#x20; \<b>Always learning. Always building. Always evolving.\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Let's connect and build something meaningful.\</i>
-\</p>
+<!-- AUTO-UPDATE:META:START -->
+<sub>Last synced on commit: pending first workflow run</sub>
+<!-- AUTO-UPDATE:META:END -->
