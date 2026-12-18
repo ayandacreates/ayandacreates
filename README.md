@@ -6,8 +6,6 @@
 
 *Curious by nature. Analytical by design. Building with purpose.*
 
-<br/>
-
 </div>
 
 ## About
@@ -19,7 +17,6 @@ I'm a Software Engineering student pursuing a Bachelor of Computing, interested 
 - 🧠 **Software architecture and system design**
 - 🤖 **Machine learning and computer vision**
 
----
 
 ## Technical Stack
 
@@ -71,7 +68,7 @@ An academic project exploring real-time pilot fatigue detection through facial a
 - Connected fatigue alerts to a smartwatch using red flashing lights and vibration.
 
 **Technologies:** `Python` `OpenCV` `TensorFlow` `Computer Vision`  
-[View Repository →](https://github.com/YOUR-USERNAME/pilot-fatigue-detection)
+[View Repository →](https://github.com/FreerkvdB/AI-Enabled-Pilot-Fatigue-Detection-Safety-System.git)
 
 ### 03. CivicConnect
 *Collaborative Software Engineering | Architecture & Technology Governance*
@@ -95,4 +92,3 @@ A civic engagement platform developed using a layered monolithic architecture.
 Outside software development, I participate in student leadership, technology initiatives, and collaborative projects. These experiences have strengthened my communication, teamwork, and problem-solving skills.
 
 > *Always learning. Always building. Always evolving.*
-
